@@ -1,0 +1,12 @@
+# -----------------------------
+# ByteTrack Tracker Configuration
+# -----------------------------
+tracker_type: bytetrack  # Tracker backend: botsort|bytetrack
+track_high_thresh: 0.25  # First-stage match threshold
+track_low_thresh: 0.1    # Second-stage threshold for low-score matches
+new_track_thresh: 0.25   # Start a new track if no match ≥ this
+track_buffer: 30         # Frames to keep lost tracks alive
+match_thresh: 0.8        # Association similarity threshold (IoU/cost)
+fuse_score: True        # Fuse detection score with motion/IoU
+min_box_area: 10        # 忽略过小目标，可选
+max_age: 30             # 最大跟踪帧数，可选
